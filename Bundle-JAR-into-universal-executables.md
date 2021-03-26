@@ -53,7 +53,7 @@ Unfortunately, Launch4j doesn't wrap the JRE in the .exe application, you have t
 2. Open Launch4j (Java 1.8.0 required i think)
 3. Choose your output file (in `<APP FOLDER>`) `(don't forget to put .exe at the end...)`
 4. Choose your JAR file
-5. Next, in the JRE tab, just type `<CUSTOM JRE DIR>`
+5. Next, in the JRE tab, just type `<CUSTOM JRE DIR>` (for example, jre_custom if we named our custom JRE folder that way)
 6. You can then put an icon, or version information but it's not necessary !
 7. Then, press the "settings" icon beside the run button. It will ask you to save a `.CFG` file, put it where you want and it'll generate the `.EXE` app in `<APP FOLDER>`
 8. Next, copy the `<CUSTOM JRE DIR>` into the `<APP FOLDER>` folder
