@@ -1,3 +1,1 @@
-- OK
-
-- ok
+- [Bundle JAR into executables](https://github.com/vykio/java-rdp/wiki/Bundle-JAR-into-universal-executables)
